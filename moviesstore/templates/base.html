@@ -38,6 +38,8 @@
               href="{% url 'cart.index' %}">Cart</a>
             {% if user.is_authenticated %}
             <a class="nav-link"
+              href="{% url 'movies.requests' %}">Movie Requests</a>
+            <a class="nav-link"
               href="{% url 'accounts.orders' %}">Orders
             </a>
             <a class="nav-link"
